@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://obsesskin-official.netlify.app/sitemap.xml
+Sitemap: https://obsesskin-pharma.netlify.app/sitemap.xml
